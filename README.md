@@ -62,7 +62,7 @@ Drop a raw clip into `raw_videos/` and run:
 python clippfastt.py raw_videos/gameplay.mp4
 ```
 
-Your CapCut-ready assets will appear inside `output/gameplay/`.
+Your Editing-ready assets will appear inside `output/gameplay/`.
 
 ---
 
