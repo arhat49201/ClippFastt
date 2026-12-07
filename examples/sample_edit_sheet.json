@@ -1,0 +1,39 @@
+{
+  "video_title_idea": "Surviving on 1 HP Against a Full Squad",
+  "hook_line": "I had literally one HP left and three players pushed my doorway.",
+  "target_fps": 60,
+  "total_estimated_duration_sec": 14.5,
+  "full_voiceover_script": "I had literally one HP left and three players pushed my doorway. Instead of panicking, I baited the first guy around the corner, snapped the counter-hit, and wiped the entire squad before they could even reload.",
+  "segments": [
+    {
+      "clip_number": 1,
+      "start_time": "00:02.50",
+      "end_time": "00:05.00",
+      "start_frame": 150,
+      "end_frame": 300,
+      "action_description": "Health bar flashes red at 1 HP as footsteps close in.",
+      "voiceover_line": "I had literally one HP left and three players pushed my doorway.",
+      "editing_note": "Fast zoom punch (118%) on HP bar + bass riser"
+    },
+    {
+      "clip_number": 2,
+      "start_time": "00:05.00",
+      "end_time": "00:08.50",
+      "start_frame": 300,
+      "end_frame": 510,
+      "action_description": "Player peeks doorway and lands an instant counter-hit.",
+      "voiceover_line": "Instead of panicking, I baited the first guy around the corner, snapped the counter-hit,",
+      "editing_note": "1.4x speed ramp into beat drop + white flash frame on impact"
+    },
+    {
+      "clip_number": 3,
+      "start_time": "00:08.50",
+      "end_time": "00:13.00",
+      "start_frame": 510,
+      "end_frame": 780,
+      "action_description": "Final two opponents eliminated back-to-back for the clutch win.",
+      "voiceover_line": "and wiped the entire squad before they could even reload.",
+      "editing_note": "Micro camera shake on final knockout + clean cut to loop"
+    }
+  ]
+}
